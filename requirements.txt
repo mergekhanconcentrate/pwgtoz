@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Herramientas offline de mesh-hybrid: solo biblioteca estándar de Python 3.10+.
+# Sin dependencias obligatorias.
+# Para ejecutar la suite también con pytest (opcional):
+#   pip install pytest>=7
+# o bien: pip install -e ".[dev]"

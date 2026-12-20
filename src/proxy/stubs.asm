@@ -1,0 +1,79 @@
+; Generado por scripts/gen_proxy_exports.py -- NO editar a mano.
+; Thunks: jmp qword ptr [real_<name>]. real_<name> arranca en not_here
+; (E_NOTIMPL) y se rellena al cargar System32\d3d12.dll en DllMain.
+.code
+STUB MACRO name
+    EXTERN real_&name:QWORD
+    stub_&name PROC
+        jmp QWORD PTR [real_&name]
+    stub_&name ENDP
+ENDM
+
+STUB Ordinal99
+STUB GetBehaviorValue
+STUB D3D12GetDebugInterface
+STUB SetAppCompatStringPointer
+STUB D3D12CoreCreateLayeredDevice
+STUB D3D12CoreGetLayeredDeviceSize
+STUB D3D12CoreRegisterLayers
+STUB D3D12CreateRootSignatureDeserializer
+STUB D3D12CreateVersionedRootSignatureDeserializer
+STUB D3D12DeviceRemovedExtendedData
+STUB D3D12EnableExperimentalFeatures
+STUB D3D12PIXEventsReplaceBlock
+STUB D3D12PIXGetThreadInfo
+STUB D3D12PIXNotifyWakeFromFenceSignal
+STUB D3D12PIXReportCounter
+STUB D3D11CreateDeviceForD3D12
+STUB D3DKMTCloseAdapter
+STUB D3DKMTDestroyAllocation
+STUB D3DKMTDestroyContext
+STUB D3DKMTDestroyDevice
+STUB D3DKMTDestroySynchronizationObject
+STUB D3DKMTPresent
+STUB D3DKMTQueryAdapterInfo
+STUB D3DKMTSetDisplayPrivateDriverFormat
+STUB D3DKMTSignalSynchronizationObject
+STUB D3DKMTUnlock
+STUB D3DKMTWaitForSynchronizationObject
+STUB EnableFeatureLevelUpgrade
+STUB OpenAdapter10
+STUB OpenAdapter10_2
+STUB CreateDirect3D11DeviceFromDXGIDevice
+STUB CreateDirect3D11SurfaceFromDXGISurface
+STUB D3D11CoreCreateDevice
+STUB D3D11CoreCreateLayeredDevice
+STUB D3D11CoreGetLayeredDeviceSize
+STUB D3D11CoreRegisterLayers
+STUB D3D11CreateDevice
+STUB D3D11CreateDeviceAndSwapChain
+STUB D3D11On12CreateDevice
+STUB D3DKMTCreateAllocation
+STUB D3DKMTCreateContext
+STUB D3DKMTCreateDevice
+STUB D3DKMTCreateSynchronizationObject
+STUB D3DKMTEscape
+STUB D3DKMTGetContextSchedulingPriority
+STUB D3DKMTGetDeviceState
+STUB D3DKMTGetDisplayModeList
+STUB D3DKMTGetMultisampleMethodList
+STUB D3DKMTGetRuntimeData
+STUB D3DKMTGetSharedPrimaryHandle
+STUB D3DKMTLock
+STUB D3DKMTOpenAdapterFromHdc
+STUB D3DKMTOpenResource
+STUB D3DKMTQueryAllocationResidency
+STUB D3DKMTQueryResourceInfo
+STUB D3DKMTRender
+STUB D3DKMTSetAllocationPriority
+STUB D3DKMTSetContextSchedulingPriority
+STUB D3DKMTSetDisplayMode
+STUB D3DKMTSetGammaRamp
+STUB D3DKMTSetVidPnSourceOwner
+STUB D3DKMTWaitForVerticalBlankEvent
+STUB D3DPerformance_BeginEvent
+STUB D3DPerformance_EndEvent
+STUB D3DPerformance_GetStatus
+STUB D3DPerformance_SetMarker
+
+END
